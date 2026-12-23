@@ -1,58 +1,61 @@
-Here's a professional and engaging README content for your website:
+# Elevate Ventures — Event Management Website
 
----
+A responsive front-end website for **Elevate Ventures**, featuring an interactive login and signup experience with a 3D card-flip animation between the two forms.
 
-# Elevate Ventures - Official Website
+## Features
 
-Welcome to the official website of **Elevate Ventures**! This platform serves as a one-stop destination for businesses seeking innovative solutions, personalized services, and unmatched expertise to drive success.
+- 🔄 Animated flip transition between **Login** and **Sign Up** panels
+- 📝 Client-side login form with email/password checks and redirect
+- 📱 Responsive layout built with Flexbox and media queries
+- 🎨 Styled background and card design using custom CSS
+- 🧩 Modular structure: separate HTML, CSS, and JavaScript files
 
----
+## Tech Stack
 
-## **About Elevate Ventures**  
-Elevate Ventures is dedicated to revolutionizing how businesses operate by delivering cutting-edge solutions designed to optimize performance, efficiency, and scalability. Whether you're a small startup or a growing enterprise, we are here to help you achieve your goals with innovative strategies and premium services.
+| Layer | Technology |
+| --- | --- |
+| Structure | HTML5 |
+| Styling | CSS3 |
+| Interactivity | Vanilla JavaScript |
 
----
+## Project Structure
 
-## **Features of Our Website**
-- **User-Friendly Interface**: Seamlessly navigate through our website with an intuitive design and responsive layout.
-- **Comprehensive Services**: Explore a wide range of business services tailored to your needs.
-- **Event Request Form**: Plan your events with ease using our interactive event request form.  
-- **Global Presence**: Learn about our global operations and how we can assist clients worldwide.  
-- **Contact Information**: Find detailed contact information to connect with us for inquiries or services.
+```text
+.
+├── index.html          # Login & signup markup
+├── login-signup.css    # Layout, animation, and responsive styles
+├── login-signup.js     # Flip toggle and form submit handling
+├── bg.jpg              # Background image
+└── LICENSE             # MIT License
+```
 
----
+## Getting Started
 
-## **How to Use the Website**
-1. **Navigate Through Sections**: Use the navigation bar to explore various pages and services.
-2. **Event Request Form**: Fill out the interactive form for event planning, providing all necessary details.  
-3. **Contact Us**: Reach out to us via the contact details listed at the bottom of the homepage for personalized assistance.
+No build tools or dependencies are required.
 
----
+```bash
+git clone https://github.com/aaiyushi2511/Elevate-Ventures.git
+cd Elevate-Ventures
+```
 
-## **Technologies Used**
-- **Frontend**: HTML5, CSS3, JavaScript
-- **Backend**: Firebase Authentication and Database (for secure interactions)
-- **Design**: Responsive design for seamless usability across devices
-- **Additional Features**: Flip animations, interactive forms, and dynamic content  
+Open `index.html` directly in your browser, or serve the folder locally:
 
----
+```bash
+python -m http.server 8000
+```
 
-## **Contact Us**
-We value your feedback and inquiries! For any questions or assistance, feel free to reach out:  
+Then visit `http://localhost:8000`.
 
-**Office Address (India)**  
-102, Greenfield Business Hub,  
-Sector 45, IT Park,  
-Vadodara, Gujarat 390012  
+> **Note:** Authentication is currently a front-end demo. Firebase auth code is included as commented reference in `login-signup.js` and is not wired up yet.
 
-**Email**: support@elevateventures.com  
-**Phone**: +91 XXXXXXXXXX
+## Related Project
 
----
+Looking for the event booking flow? Check out [Elevate-Ventures-Form](https://github.com/aaiyushi2511/Elevate-Ventures-Form).
 
-## **License**
-This website is developed and maintained by **Elevate Ventures**. All content and assets are protected and licensed under the company.
+## License
 
---- 
+Distributed under the [MIT License](LICENSE).
 
-Let me know if you'd like any customizations or additions!
+## Author
+
+[Aayushi Shah](https://github.com/aaiyushi2511)
